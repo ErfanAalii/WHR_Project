@@ -29,3 +29,6 @@ data/*
 !permutation_importance.png
 !error_distribution.png
 !predictions_vs_actual.png
+
+# IDE settings
+.idea/
