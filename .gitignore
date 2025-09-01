@@ -1,0 +1,31 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Data Files - Keep the empty 'data' folder but ignore its content
+data/*
+!data/.gitkeep
+
+# Models & Artifacts - Ignore all, then make exceptions for results
+*.joblib
+*.png
+*.csv
+!model_performance_tuned_summary.csv
+!error_analysis_results.csv
+!r2_comparison.png
+!permutation_importance.png
+!error_distribution.png
+!predictions_vs_actual.png
